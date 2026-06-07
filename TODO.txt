@@ -1,0 +1,6 @@
+aged brie should have item quality 1
+sulfuras should have item quality 0 after updating quality 81+ times
+aged brie should have item quality 50 after updating quality for 51+ times
+sulfuras should have item quality 80 after updating always
+sulfuras' sell_in date should not decrease after updating always
+aged brie should have quality 4 after updating 3 times
