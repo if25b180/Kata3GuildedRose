@@ -19,4 +19,12 @@ describe("Gilded Rose", function() {
 
     expect(items[1].quality).toEqual(50);
   });
+
+  it("should have item quality 80 for sulfuras even after updating quality 100 times", function() {
+    for (let i = 0; i < 100; i++) {
+      update_quality();
+    }
+
+    expect(items[3].quality).toEqual(80);
+  });
 });
