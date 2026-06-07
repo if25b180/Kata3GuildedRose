@@ -11,4 +11,12 @@ describe("Gilded Rose", function() {
 
     expect(items[0].quality).toEqual(0);
   });
+
+  it("should have item quality 50 after updating quality 51 times for aged brie", function() {
+    for (let i = 0; i < 51; i++) {
+      update_quality();
+    }
+
+    expect(items[1].quality).toEqual(50);
+  });
 });
