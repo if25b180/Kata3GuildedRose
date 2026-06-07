@@ -27,4 +27,12 @@ describe("Gilded Rose", function() {
 
     expect(items[3].quality).toEqual(80);
   });
+
+  it("should have sell_in 0 for sulfuras even after updating 100 times", function() {
+    for (let i = 0; i < 100; i++) {
+      update_quality();
+    }
+
+    expect(items[3].sell_in).toEqual(0);
+  });
 });
