@@ -1,4 +1,8 @@
 describe("Gilded Rose", function() {
+  beforeEach(function() {
+    reset_items();
+  });
+
   it("should have item quality 1 for aged brie", function() {
     update_quality();
     expect(items[1].quality).toEqual(1);
@@ -34,5 +38,13 @@ describe("Gilded Rose", function() {
     }
 
     expect(items[3].sell_in).toEqual(0);
+  });
+
+  it("should have quality 4 after updating 3 times for aged brie", function () {
+    for (let i = 0; i < 3; i++) {
+      update_quality();
+    }
+
+    expect(items[1].quality).toEqual(4);
   });
 });
