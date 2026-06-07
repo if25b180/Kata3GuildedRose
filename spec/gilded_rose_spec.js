@@ -1,9 +1,8 @@
 describe("Gilded Rose", function() {
 
-  it("should foo", function() {
-    items = [ new Item("foo", 0, 0) ];
+  it("it should have item quality 1 for aged brie", function() {
     update_quality();
-    expect(items[0].name).toEqual("fixme");
+    expect(items[1].quality).toEqual(1);
   });
 
 });
