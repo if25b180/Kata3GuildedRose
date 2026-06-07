@@ -1,0 +1,3 @@
+start with TDD step 1 write failing test for first todo, commit
+Continue with TDD step 2 write simplest production code, commit
+Refactor if necessary (step 3) and commit
