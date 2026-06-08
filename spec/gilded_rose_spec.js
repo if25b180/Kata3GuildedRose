@@ -1,11 +1,20 @@
 describe("Gilded Rose", function() {
+  let testables = {
+    dexterity_vest: 0,
+    aged_brie: 1,
+    elixir: 2,
+    sulfuras: 3,
+    backstage_pass: 4,
+    conjured_mana_cake: 5
+  };
+
   beforeEach(function() {
     reset_items();
   });
 
   it("should have item quality 1 for aged brie", function() {
     update_quality();
-    expect(items[1].quality).toEqual(1);
+    expect(items[testables.aged_brie].quality).toEqual(1);
   });
 
   it("should have item quality 0 after updating quality 21 times for dexterity vest", function() {
@@ -13,7 +22,7 @@ describe("Gilded Rose", function() {
       update_quality();
     }
 
-    expect(items[0].quality).toEqual(0);
+    expect(items[testables.dexterity_vest].quality).toEqual(0);
   });
 
   it("should have item quality 50 after updating quality 51 times for aged brie", function() {
@@ -21,7 +30,7 @@ describe("Gilded Rose", function() {
       update_quality();
     }
 
-    expect(items[1].quality).toEqual(50);
+    expect(items[testables.aged_brie].quality).toEqual(50);
   });
 
   it("should have item quality 80 for sulfuras even after updating quality 100 times", function() {
@@ -29,7 +38,7 @@ describe("Gilded Rose", function() {
       update_quality();
     }
 
-    expect(items[3].quality).toEqual(80);
+    expect(items[testables.sulfuras].quality).toEqual(80);
   });
 
   it("should have sell_in 0 for sulfuras even after updating 100 times", function() {
@@ -37,7 +46,7 @@ describe("Gilded Rose", function() {
       update_quality();
     }
 
-    expect(items[3].sell_in).toEqual(0);
+    expect(items[testables.sulfuras].sell_in).toEqual(0);
   });
 
   it("should have quality 4 after updating 3 times for aged brie", function () {
@@ -45,7 +54,7 @@ describe("Gilded Rose", function() {
       update_quality();
     }
 
-    expect(items[1].quality).toEqual(4);
+    expect(items[testables.aged_brie].quality).toEqual(4);
   });
 
   it("should have quality 2 after updating 2 times for conjured mana cake", function() {
@@ -53,6 +62,6 @@ describe("Gilded Rose", function() {
       update_quality();
     }
 
-    expect(items[5].quality).toEqual(2);
+    expect(items[testables.conjured_mana_cake].quality).toEqual(2);
   });
 });
