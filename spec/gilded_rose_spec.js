@@ -47,4 +47,12 @@ describe("Gilded Rose", function() {
 
     expect(items[1].quality).toEqual(4);
   });
+
+  it("should have quality 2 after updating 2 times for conjured mana cake", function() {
+    for (let i = 0; i < 2; i++) {
+      update_quality();
+    }
+
+    expect(items[5].quality).toEqual(2);
+  });
 });
